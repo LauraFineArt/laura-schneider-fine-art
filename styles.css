@@ -328,27 +328,27 @@ nav a {
 }
 
 .gallery {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 30px;
-  align-items: start;
+  column-count: 3;
+  column-gap: 30px;
 }
+
 @media (min-width: 1200px) {
   .gallery {
-    grid-template-columns: repeat(4, 1fr);
+    column-count: 4;
   }
 }
+
 .painting-link {
   display: block;
   text-decoration: none;
+  break-inside: avoid;
+  margin-bottom: 30px;
 }
 
 .painting-link img {
   display: block;
-
   width: 100%;
   height: auto;
-
   transition: opacity 0.25s ease;
 }
 
