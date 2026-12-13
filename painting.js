@@ -46,6 +46,17 @@ nav.addEventListener("click", function (event) {
 
 const paintings = [
   {
+    slug: "Lemons",
+    title: "Lemons",
+    image: "images/lemons_2026.jpg",
+    size: '16" × 20"',
+    medium: "Oil on Canvas",
+    year: "2026",
+    availability: "Available",
+    description:
+      "Lemons (2026), a vibrant oil painting by Laura Schneider of a green bowl surrounded by reflections."
+  },
+  {
     slug: "phantom",
     title: "Phantom",
     image: "images/phantom_2026.jpg",
