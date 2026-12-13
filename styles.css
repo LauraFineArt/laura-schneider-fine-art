@@ -175,13 +175,13 @@ nav a {
 }
 
 .slide-three {
-  background-image: url("images/chandelier_match_2026.jpg");
+  background-image: url("images/burning_match_2026.jpg");
   animation-delay: 10s;
   background-position: 10% 25%;
 }
 
 .slide-four {
-  background-image: url("images/burning_match_2026.jpg");
+  background-image: url("images/chandelier_2026.jpg");
   animation-delay: 15s;
 }
 
