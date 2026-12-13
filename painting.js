@@ -53,7 +53,8 @@ const paintings = [
     medium: "Oil on Canvas",
     year: "2026",
     availability: "Available",
-    description:"Lemons (2026), a vibrant oil painting by Laura Schneider."
+    description:
+      "Lemons (2026), a vibrant oil painting by Laura Schneider."
   },
 
   {
