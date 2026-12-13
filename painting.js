@@ -46,15 +46,14 @@ nav.addEventListener("click", function (event) {
 
 const paintings = [
   {
-    slug: "Lemons",
+    slug: "lemons",
     title: "Lemons",
     image: "images/lemons_2026.jpg",
     size: '16" × 20"',
     medium: "Oil on Canvas",
     year: "2026",
     availability: "Available",
-    description:
-      "Lemons (2026), a vibrant oil painting by Laura Schneider.
+    description:"Lemons (2026), a vibrant oil painting by Laura Schneider."
   },
 
   {
@@ -66,7 +65,7 @@ const paintings = [
     year: "2026",
     availability: "Available",
     description:
-      "Phantom (2026), a dark surreal oil painting by Laura Schneider.
+      "Phantom (2026), a dark surreal oil painting by Laura Schneider."
   },
 
   {
