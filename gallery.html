@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -11,15 +12,15 @@
   >
 
   <meta property="og:title" content="Laura Schneider Fine Art | Gallery">
-<meta property="og:description" content="Browse original contemporary oil paintings by Laura Schneider.">
-<meta property="og:image" content="https://lauraschneiderfineart.com/images/chandelier_2026.jpg">
-<meta property="og:url" content="https://lauraschneiderfineart.com/gallery.html">
-<meta property="og:type" content="website">
+  <meta property="og:description" content="Browse original contemporary oil paintings by Laura Schneider.">
+  <meta property="og:image" content="https://lauraschneiderfineart.com/images/chandelier_2026.jpg">
+  <meta property="og:url" content="https://lauraschneiderfineart.com/gallery.html">
+  <meta property="og:type" content="website">
 
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Laura Schneider Fine Art | Gallery">
-<meta name="twitter:description" content="Browse original contemporary oil paintings by Laura Schneider.">
-<meta name="twitter:image" content="https://lauraschneiderfineart.com/images/chandelier_2026.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Laura Schneider Fine Art | Gallery">
+  <meta name="twitter:description" content="Browse original contemporary oil paintings by Laura Schneider.">
+  <meta name="twitter:image" content="https://lauraschneiderfineart.com/images/chandelier_2026.jpg">
 
   <meta
     name="viewport"
@@ -27,9 +28,9 @@
   >
 
   <link
-  rel="stylesheet"
-  href="styles.css?v=2"
->
+    rel="stylesheet"
+    href="styles.css?v=3"
+  >
 
   <link
     rel="icon"
@@ -83,6 +84,7 @@
 <section class="gallery-section">
 
   <div class="gallery">
+
     <a
       href="painting.html?art=lemons"
       class="painting-link"
@@ -177,6 +179,8 @@
 </footer>
 
 
+<!-- MOBILE NAVIGATION -->
+
 <script>
   const nav = document.getElementById("nav");
   const hamburger = document.querySelector(".hamburger");
@@ -220,6 +224,57 @@
       closeMenu();
     }
   });
+</script>
+
+
+<!-- RESPONSIVE GALLERY LAYOUT -->
+
+<script>
+  const gallery = document.querySelector(".gallery");
+  const paintings = gallery.querySelectorAll(".painting-link");
+
+  function layoutGallery() {
+
+    const columns = window.innerWidth >= 1200
+      ? 4
+      : window.innerWidth >= 768
+        ? 3
+        : 1;
+
+    const gap = 30;
+    const heights = Array(columns).fill(0);
+
+    gallery.style.position = "relative";
+    gallery.style.display = "block";
+
+    const width = (
+      gallery.clientWidth - gap * (columns - 1)
+    ) / columns;
+
+    paintings.forEach(function (painting, index) {
+
+      const column = index % columns;
+
+      painting.style.position = "absolute";
+      painting.style.width = width + "px";
+      painting.style.left = column * (width + gap) + "px";
+      painting.style.top = heights[column] + "px";
+
+      heights[column] += painting.getBoundingClientRect().height;
+
+    });
+
+    gallery.style.height = Math.max(...heights) + "px";
+  }
+
+  window.addEventListener("load", layoutGallery);
+  window.addEventListener("resize", layoutGallery);
+
+  gallery.querySelectorAll("img").forEach(function (image) {
+    image.addEventListener("load", layoutGallery);
+  });
+
+  layoutGallery();
 </script>
 
 </body>
