@@ -164,24 +164,24 @@ nav a {
 }
 
 .slide-one {
-  background-image: url("images/vortex_2026.jpg");
+  background-image: url("images/lemons_2026.jpg");
   animation-delay: 0s;
   background-position: 10% 25%;
 }
 
 .slide-two {
-  background-image: url("images/chandelier_2026.jpg");
+  background-image: url("images/vortex_2026.jpg");
   animation-delay: 5s;
 }
 
 .slide-three {
-  background-image: url("images/burning_match_2026.jpg");
+  background-image: url("images/chandelier_match_2026.jpg");
   animation-delay: 10s;
   background-position: 10% 25%;
 }
 
 .slide-four {
-  background-image: url("images/spellbound_2026.jpg");
+  background-image: url("images/burning_match_2026.jpg");
   animation-delay: 15s;
 }
 
