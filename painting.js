@@ -54,8 +54,9 @@ const paintings = [
     year: "2026",
     availability: "Available",
     description:
-      "Lemons (2026), a vibrant oil painting by Laura Schneider of a green bowl surrounded by reflections."
+      "Lemons (2026), a vibrant oil painting by Laura Schneider.
   },
+
   {
     slug: "phantom",
     title: "Phantom",
@@ -65,7 +66,7 @@ const paintings = [
     year: "2026",
     availability: "Available",
     description:
-      "Phantom (2026), a dark surreal oil painting by Laura Schneider of a green bowl surrounded by reflections."
+      "Phantom (2026), a dark surreal oil painting by Laura Schneider.
   },
 
   {
