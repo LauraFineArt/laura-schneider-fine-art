@@ -260,7 +260,7 @@
       painting.style.left = column * (width + gap) + "px";
       painting.style.top = heights[column] + "px";
 
-      heights[column] += painting.getBoundingClientRect().height;
+      heights[column] += painting.getBoundingClientRect().height + gap;
 
     });
 
